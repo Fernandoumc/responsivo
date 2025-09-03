@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(247, 247, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow:  2px 2x 2px rgba(0,0,0,0.13);
+    border: solid 1px rgba(0,0,0,0.13);
+    width: 40vw;
+}
+
+img{
+
+    margin-top: 30px;
+    width: 30%;
+}
+
+h1{
+    font-size: 20px;
+}
+
+#celular-pequeno{
+
+    display: none;
+}
+
+#celular-medio{
+    display: none;
+}
+
+#table {
+    display: none;
+}
+
+#notebook{
+
+    display: none;
+}
+
+#desktop{
+
+    display: none;
+}
+
+#monitores-grandes{
+
+    display: block;
+}
+
+@media (max-width: 480px){
+    h1{
+        color: red;
+    }
+    #celular-pequeno{
+
+        display: block;
+    }
+    
+    #celular-medio{
+        display: none;
+    }
+    
+    #table {
+        display: none;
+    }
+    
+    #notebook{
+    
+        display: none;
+    }
+    
+    #desktop{
+    
+        display: none;
+    }
+    
+    #monitores-grandes{
+    
+        display: none;
+    }
+}
+@media (min-width:481px) and  (max-width:768px) {
+    h1{
+        color: rgb(0, 255, 8);
+    }
+    #celular-pequeno{
+
+        display: none;
+    }
+    
+    #celular-medio{
+        display: block;
+    }
+    
+    #table {
+        display: none;
+    }
+    
+    #notebook{
+    
+        display: none;
+    }
+    
+    #desktop{
+    
+        display: none;
+    }
+    
+    #monitores-grandes{
+    
+        display: none;
+    }
+    body{
+        background-color: grey;
+    }
+}
+@media (min-width:768px) and  (max-width:1024px){
+    h1{
+        color: rgb(60, 0, 255);
+    }
+    #celular-pequeno{
+
+        display: none;
+    }
+    
+    #celular-medio{
+        display: none;
+    }
+    
+    #table {
+        display: block;
+    }
+    
+    #notebook{
+    
+        display: none;
+    }
+    
+    #desktop{
+    
+        display: none;
+    }
+    
+    #monitores-grandes{
+    
+        display: none;
+    }
+
+}
+@media (min-width:1024px) and  (max-width:1440px){
+    h1{
+        color: rgb(0, 102, 255);
+    }
+    #celular-pequeno{
+
+        display: none;
+    }
+    
+    #celular-medio{
+        display: none;
+    }
+    
+    #table {
+        display: none;
+    }
+    
+    #notebook{
+    
+        display: block;
+    }
+    
+    #desktop{
+    
+        display: none;
+    }
+    
+    #monitores-grandes{
+    
+        display: none;
+    }
+
+}
+@media (min-width:1440px) and  (max-width:1920px){
+    h1{
+        color: rgb(128, 0, 255);
+    }
+    #celular-pequeno{
+
+        display: none;
+    }
+    
+    #celular-medio{
+        display: none;
+    }
+    
+    #table {
+        display: none;
+    }
+    
+    #notebook{
+    
+        display: none;
+    }
+    
+    #desktop{
+    
+        display: block;
+    }
+    
+    #monitores-grandes{
+    
+        display: none;
+    }
+
+}
